@@ -5,6 +5,14 @@ Welcome to the player-controller wiki!
 * Flutter
 * Websockets
 
+## Flutter
+
+Flutter will be used to create a native mobile application for the player controller.
+
+## Websockets
+
+Websockets will be the primary method of communication between the server and clients.
+
 # Design
 
 The Player Controller will consist of 2 screens:
