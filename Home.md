@@ -1,0 +1,21 @@
+Welcome to the player-controller wiki!
+
+# Tools
+
+* Flutter
+* Websockets
+
+# Design
+
+The Player Controller will consist of 2 screens:
+
+1. Lobby Screen
+2. Controller Screen
+
+## Lobby Screen
+
+Here, players can join a hosted game by entering the room code. Once a room code is entered, a websocket connection will be created and players will be moved to the game screen
+
+## Controller Screen
+
+Since the game visuals are hosted on a separate device, the controller screen will have large directional buttons to input movement directions, along with an option to resign from the game.
