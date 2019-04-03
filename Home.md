@@ -10,7 +10,7 @@ Welcome to the player-controller wiki!
 The Player Controller will consist of 2 screens:
 
 1. Lobby Screen
-2. Controller Screen
+1. Controller Screen
 
 ## Lobby Screen
 
