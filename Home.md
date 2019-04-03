@@ -3,15 +3,15 @@ Welcome to the player-controller wiki!
 # Tools
 
 * Flutter
-* Websockets
+* Firebase
 
 ## Flutter
 
 Flutter will be used to create a native mobile application for the player controller.
 
-## Websockets
+## Firebase
 
-Websockets will be the primary method of communication between the server and clients.
+The application will communicate with Firebase to get game updates in real time.
 
 # Design
 
