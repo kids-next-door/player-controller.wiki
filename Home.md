@@ -26,4 +26,4 @@ Here, players can join a hosted game by entering the room code. Once a room code
 
 ## Controller Screen
 
-Since the game visuals are hosted on a separate device, the controller screen will have large directional buttons to input movement directions, along with an option to resign from the game.
+The first option on the controller screen will be a button to signal the player is ready to begin. Since the game visuals are hosted on a separate device, the controller screen will have large directional buttons to input movement directions, along with an option to resign from the game.
