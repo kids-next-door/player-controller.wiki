@@ -1,5 +1,7 @@
 Welcome to the player-controller wiki!
 
+[Project Board](https://github.com/orgs/kids-next-door/projects/4)
+
 # Tools
 
 * Flutter
